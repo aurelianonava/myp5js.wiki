@@ -27,7 +27,9 @@ title: p5js - Project #4
 ---
 
 
-<center width=900 height=400>
 <a class="jsbin-embed" href="http://jsbin.com/fekujem/2/embed?html,js,output&height=500px&width=900px">JS Bin on jsbin.com</a><script src="http://static.jsbin.com/js/embed.min.js?3.35.12"></script>
 
-</center>
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://jsbin.com/fekujem/2/embed?html,js,output&height=500px&width=900px)
+
