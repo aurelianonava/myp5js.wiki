@@ -19,7 +19,7 @@ function draw() {
 3. Using [fill() function](https://p5js.org/reference/#/p5/fill "fill() function"), add:
   *  a gray scale color to ellipse. 
 
-After finishing with part 5 of instructions, you should have:
+After finishing, you should have:
 ![Ellipse filled with color](https://raw.githubusercontent.com/wiki/aurelianonava/aurelianonava.github.io/img/ellipse-01.png)
 
 
