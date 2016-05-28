@@ -26,7 +26,7 @@ After finishing, you should have:
 
 ![Ellipse filled with color](https://raw.githubusercontent.com/wiki/aurelianonava/aurelianonava.github.io/img/ellipse-01.png)
 
-
+[Project educational standard(s)](https://github.com/aurelianonava/myp5js/wiki/docs/standards-project-01.md)
 ### To include: 
 1. Better alignment with standards met by project.
 2. Project Rubric
