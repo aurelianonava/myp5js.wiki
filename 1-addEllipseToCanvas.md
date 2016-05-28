@@ -19,4 +19,15 @@ function draw() {
 3. Using [fill() function](https://p5js.org/reference/#/p5/fill "fill() function"), add:
   *  a gray scale color to ellipse. 
 
-template, add an ellipse to the canvas with a radius of 100 pixels. 
+After finishing with part 5 of instructions, you should have:
+![Ellipse filled with color](https://raw.githubusercontent.com/wiki/aurelianonava/aurelianonava.github.io/img/ellipse-01.png)
+
+
+### To include: 
+1. Better alignment with standards met by project.
+2. Project Rubric
+3. Create teacher instructinos README.md file.
+4. Instructions to creating a Gist and publish to [bl.ocks.org](http://bl.ocks.org) 
+
+
+[1]: aurelianonava.github.io/myp5js/wiki/math-standards 
