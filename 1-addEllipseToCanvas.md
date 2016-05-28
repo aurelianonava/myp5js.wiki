@@ -20,6 +20,7 @@ function draw() {
   *  a gray scale color to ellipse. 
 
 After finishing, you should have:
+
 ![Ellipse filled with color](https://raw.githubusercontent.com/wiki/aurelianonava/aurelianonava.github.io/img/ellipse-01.png)
 
 
