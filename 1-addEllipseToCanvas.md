@@ -10,6 +10,9 @@ function draw() {
 }
 ```
 
+Watch this video: 
+[Working with a text editor](https://goo.gl/11n1kw "Text editor basics")
+
 **Add this:**
 1. Canvas with default width and height (don't pass any arguments to the createCanvas() function)
 2. Create an ellipse in setup().
@@ -27,7 +30,7 @@ After finishing, you should have:
 ### To include: 
 1. Better alignment with standards met by project.
 2. Project Rubric
-3. Create teacher instructinos README.md file.
+3. Create teacher instructions README.md file.
 4. Instructions to creating a Gist and publish to [bl.ocks.org](http://bl.ocks.org) 
 
 
