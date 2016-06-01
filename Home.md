@@ -24,9 +24,11 @@ Note: instructions assume [git](https://git-scm.com/ "Official git site") is ins
 4. Project branches need to be tracked:
   1. To track a branch named `project-01`
     1. git checkout --track origin/project-01
+    2. To check if you are tracking desired branch (check from branch):
+      1. git remote -v 
  
 
 Instructions for first project:
-[Project: addEllipseToCanvas](https://github.com/aurelianonava/myp5js/wiki "Project: addEllipseToCanvas") 
+[Project: addEllipseToCanvas](https://github.com/aurelianonava/myp5js/wiki/1-addEllipseToCanvas "Project: addEllipseToCanvas") 
  
 
