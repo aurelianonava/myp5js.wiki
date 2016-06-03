@@ -1,4 +1,4 @@
-p5js -- Porject Home 
+p5js -- Project Home 
 --------------------
 ### Project branch organization and purpose (Note: explanation can be re-worded so that it is suitable to middle school students )
 
